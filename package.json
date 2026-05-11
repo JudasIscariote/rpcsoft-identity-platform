@@ -1,0 +1,35 @@
+{
+  "name": "rpcsoft-identity-platform",
+  "version": "1.0.0",
+  "description": "Reusable identity and authentication platform built with Node.js, Express and PostgreSQL.",
+  "type": "module",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+  "scripts": {
+    "dev": "node src/server.js",
+    "start": "node src/server.js",
+    "lint": "eslint .",
+    "format": "prettier --write ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JudasIscariote/rpcsoft-identity-platform.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/JudasIscariote/rpcsoft-identity-platform/issues"
+  },
+  "homepage": "https://github.com/JudasIscariote/rpcsoft-identity-platform#readme",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.3.0",
+    "eslint-config-prettier": "^10.1.8",
+    "globals": "^17.6.0",
+    "prettier": "^3.8.3"
+  }
+}

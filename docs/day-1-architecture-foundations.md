@@ -6,9 +6,9 @@ Reusable Identity Platform.
 
 - routes: Sólo enrutan las peticiones.
 - middlewares: Serán los encargados de validaciones y análisis ANTES de llegar a controladores y negocio real. Dentro de los middlewares que utilizaremos estarán:
-    - Auth Middleware: Se encargará de verificar JWT, sesiones y permisos.
-    - Rate Limiter: Se encargará de proteger contra fuerza bruta, spam y abusos.
-    - Validation Middleware: Se encargará de analizar datos de la petición, como body, params y query.
+  - Auth Middleware: Se encargará de verificar JWT, sesiones y permisos.
+  - Rate Limiter: Se encargará de proteger contra fuerza bruta, spam y abusos.
+  - Validation Middleware: Se encargará de analizar datos de la petición, como body, params y query.
 - controllers: La capa de controllers será responsable de recibir requests HTTP, extraer información relevante de la petición, delegar la lógica de negocio a los services correspondientes y retornar una response adecuada al cliente.
 - services: Serán los encargados del CEREBRO del negocio, como por ejemplo lógica auth, reglas de negocio, seguridad, JWT, refresh tokens y validaciones complejas.
 - repositories: Serán los encargados del acceso a los datos, de manera desacoplada, de tal forma de poder modificarlos. Esto permitirá modificar tecnologías de infraestructura (ORM, motor de base de datos, proveedores externos, etc.) sin afectar la lógica de negocio ni las capas superiores.
@@ -35,6 +35,7 @@ Reusable Identity Platform.
 Cada capa y módulo tendrá una responsabilidad bien definida, de manera tal que podamos determinar funciones, reducción de errores, así como mejorar el testing, mantenimiento y seguridad.
 
 Dentro de nuestro proyecto, encontraremos las siguientes capas y responsabilidades asociadas:
+
 - Authentication: ¿Quién es?
 - Authorization: ¿Qué puede hacer?
 - Security: ¿Es seguro permitirle esta acción?
@@ -50,6 +51,7 @@ Los beneficios de una arquitectura desacoplada permitirán evolucionar módulos 
 La plataforma seguirá un enfoque Zero Trust, donde ninguna entrada externa será considerada confiable por defecto.
 
 Toda petición deberá ser:
+
 - validada
 - autenticada
 - autorizada
