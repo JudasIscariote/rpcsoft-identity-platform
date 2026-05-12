@@ -1,4 +1,5 @@
 import express from 'express';
+import { errorHandlerMiddleware } from './middlewares/error-handler.middleware.js';
 
 const app = express();
 
@@ -9,5 +10,7 @@ app.get('/health', (req, res) => {
         status: 'ok',
     });
 });
+
+app.use(errorHandlerMiddleware);
 
 export default app;
